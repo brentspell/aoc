@@ -2,6 +2,7 @@
 
 This repo contains my solutions to the [Advent of Code](https://adventofcode.com/events) challenges, in reverse completion order.
 
+* [2026](https://adventofcode.com/2026): Python/Jupyter
 * [2025](https://adventofcode.com/2025): Rust
 * [2024](https://adventofcode.com/2024): Python
 * [2023](https://adventofcode.com/2023): Rust
